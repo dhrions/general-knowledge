@@ -26,13 +26,6 @@ de ses sous-domaines : un site Antora écrit en AsciiDoc sous `content/`. Le sit
 les connaissances elles-mêmes, et sa hiérarchie est assumée subjective, centrée sur une vision
 française de la culture générale.
 
-[source,bash]
-----
-# générer le site dans content/build/
-cd content
-antora antora-playbook.yml
-----
-
 == Prérequis
 
 Si Antora n'est pas installé, voir link:https://docs.antora.org/antora/latest/install-and-run-quickstart/#install-antora[cette section] de la documentation officielle d'Antora.
@@ -47,5 +40,14 @@ gitingest -e digest.txt -e *build -e *env -e *cercle*
 ----
 
 == Documentation
+
+Pour générer le site, depuis la racine du dépôt :
+
+[source,bash]
+----
+# générer le site dans content/build/
+cd content
+antora antora-playbook.yml
+----
 
 De la documentation sur le présent dépôt est présent en ouvrant link:docs/build/antora/index.html[] avec un navigateur web.
