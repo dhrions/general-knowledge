@@ -10,15 +10,17 @@ Backlog technique de **general-knowledge** — tâches actionnables, à mon usag
 - [ ] `docs/modules/nav.adoc` est vide alors qu'`antora.yml` le référence comme seule nav (docs/antora.yml:6) → le menu de doc ne contient rien au build ; y ajouter au moins l'entrée `index.adoc`
 - [ ] Déplacer/renommer le nav vers l'emplacement canonique `docs/modules/ROOT/nav.adoc`
 - [ ] Supprimer le scaffold Antora mort `docs/modules/comprehensive-module/` (attachments/examples/images/pages/partials — README.adoc placeholders jamais peuplés, non référencé dans `antora.yml`)
-- [ ] Réécrire `docs/modules/ROOT/pages/index.adoc` : le texte actuel est un scaffold non adapté, il pointe vers un dossier `main/` qui n'existe pas dans ce dépôt (le contenu réel vit dans `content/`)
+- [x] Réécrire `docs/modules/ROOT/pages/index.adoc` : le texte actuel est un scaffold non adapté, il pointe vers un dossier `main/` qui n'existe pas dans ce dépôt (le contenu réel vit dans `content/`)
 - [ ] Créer `.repo-meta.json` à la racine (le repo est déjà répertorié dans `repos-meta/REPOS_INDEX.md:137`)
 
 ## README
 
-- [ ] Corriger le lien `content/build/antora/index.html` → `content/build/culture-generale/antora/index.html` (composant Antora nommé `culture-generale`, cf. content/antora.yml:1)
+- [x] Corriger le lien `content/build/antora/index.html` → `content/build/culture-generale/antora/index.html` (composant Antora nommé `culture-generale`, cf. content/antora.yml:1)
 - [ ] Corriger le lien `docs/build/antora/index.html` → `docs/build/ma-documentation/index.html` (composant Antora nommé `ma-documentation`, cf. docs/antora.yml:1)
 - [ ] Ajouter une description courte en citation (`>`) sous l'en-tête du README
-- [ ] Préfixer la section TL;DR de l'émoji réservé `⚡` (`== ⚡ TL;DR`)
+- [ ] Remplacer les attributs de gabarit de l'en-tête du README (`:description: Example AsciiDoc document`, `:keywords: AsciiDoc`) ; même défaut dans `content/modules/ROOT/pages/index.adoc`
+- [ ] Corriger le chemin de sortie du site dans `CLAUDE.md` : `content/build/culture-generale/antora/index.html` y est donné, la sortie réelle est `content/build/culture-generale/main/` (`version: true`, cf. commentaire de `.gitea/workflows/docs.yml`)
+- [x] Préfixer la section TL;DR de l'émoji réservé `⚡` (`== ⚡ TL;DR`)
 
 ## CI/CD
 

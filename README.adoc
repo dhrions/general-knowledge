@@ -18,22 +18,33 @@ Version 2.0.0, 20/08/2025
 :url-wiki: https://fr.wikipedia.org/wiki
 :url-wiki-Europe-Ouest: {url-wiki}/Europe_de_l%27Ouest
 
-== TL;DR
+== ⚡ TL;DR
 
-Ma documentation de culture générale est accessible en ouvrant link:content/build/antora/index.html[] avec un navigateur web.
+Hiérarchise les connaissances de culture générale à acquérir, avec les ressources les plus
+utiles pour chacune, en cercles concentriques qui vont des fondamentaux de chaque domaine à ceux
+de ses sous-domaines : un site Antora écrit en AsciiDoc sous `content/`. Le site ne contient pas
+les connaissances elles-mêmes, et sa hiérarchie est assumée subjective, centrée sur une vision
+française de la culture générale.
 
-Si le dossier `/build` n'existe pas, il faut générer la documentation.
-Pour ce faire, on peut exécuter la commande suivante depuis le dossier `/content` :
-
-[source, bash]
+[source,bash]
+----
+# générer le site dans content/build/
+cd content
 antora antora-playbook.yml
+----
 
-Si Antora n'est pas installé, on peut consulter link:https://docs.antora.org/antora/latest/install-and-run-quickstart/#install-antora[cette section] de la page dédiée à l'installation du site officielle d'Antora.
+== Prérequis
 
-Pour générer un digest du dépôt, on peut taper, depuis la racine du dépôt :
+Si Antora n'est pas installé, voir link:https://docs.antora.org/antora/latest/install-and-run-quickstart/#install-antora[cette section] de la documentation officielle d'Antora.
 
-[source, bash]
+== Digest du dépôt
+
+Pour générer un digest du dépôt, depuis sa racine :
+
+[source,bash]
+----
 gitingest -e digest.txt -e *build -e *env -e *cercle*
+----
 
 == Documentation
 
