@@ -11,7 +11,6 @@ Backlog technique de **general-knowledge** — tâches actionnables, à mon usag
 - [ ] Déplacer/renommer le nav vers l'emplacement canonique `docs/modules/ROOT/nav.adoc`
 - [ ] Supprimer le scaffold Antora mort `docs/modules/comprehensive-module/` (attachments/examples/images/pages/partials — README.adoc placeholders jamais peuplés, non référencé dans `antora.yml`)
 - [x] Réécrire `docs/modules/ROOT/pages/index.adoc` : le texte actuel est un scaffold non adapté, il pointe vers un dossier `main/` qui n'existe pas dans ce dépôt (le contenu réel vit dans `content/`)
-- [ ] Créer `.repo-meta.json` à la racine (le repo est déjà répertorié dans `repos-meta/REPOS_INDEX.md:137`)
 
 ## README
 
