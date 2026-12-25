@@ -1,6 +1,5 @@
 = Culture générale
 Dhrions
-Version 2.0.0, 20/08/2025
 // Document attributes
 :sectnums:                                                          
 :toc:                                                   
