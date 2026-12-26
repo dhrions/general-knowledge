@@ -16,7 +16,9 @@ cd content && antora antora-playbook.yml
 cd docs && antora antora-playbook.yml
 ```
 
-Output: `content/build/culture-generale/antora/index.html`
+Output: `content/build/culture-generale/<branch>/index.html`. `content/antora.yml` sets
+`version: true`, so the version folder is the git branch being built: `main/` from `main`,
+`antora/` in the GitHub Pages workflow.
 
 ## Repository Structure
 
@@ -29,4 +31,7 @@ Output: `content/build/culture-generale/antora/index.html`
 
 ## CI/CD
 
-Deploys to GitHub Pages on push to `antora` branch. The `check_broken_links.yml` workflow validates AsciiDoc links (non-blocking).
+- Push to `antora`: `.github/workflows/publish.yml` deploys to GitHub Pages, and
+  `.github/workflows/check_broken_links.yml` checks AsciiDoc links (non-blocking).
+- Push to `main` that touches `docs/` or `content/`: `.gitea/workflows/docs.yml` builds and
+  deploys both sites.
